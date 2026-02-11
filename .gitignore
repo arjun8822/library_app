@@ -1,0 +1,24 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+for_library/
+venv/
+env/
+.env
+
+# Node.js
+**/node_modules/
+**/.next/
+
+# IDE files
+.vscode/
+.idea/
+
+# Backend stuff
+**/__pycache__/
+*.py[cod]
+**/db.sqlite3
+**/staticfiles/
+**/media/
